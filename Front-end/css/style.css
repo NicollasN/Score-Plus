@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f2f5;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 480px;
+}
+
+.logo {
+    font-size: 2.5rem;
+    color: #1a73e8;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+h2 {
+    color: #555;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+
+.section-box {
+    background-color: #fdfdfd;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 1rem;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #333;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.input-group label small {
+    font-weight: normal;
+    color: #1a73e8;
+    font-style: italic;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #1a73e8;
+}
+
+/* Painel de Pontos */
+.resultado-box {
+    background-color: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 1.5rem;
+}
+
+.ponto-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    font-size: 0.95rem;
+    color: #666;
+}
+
+.ponto-info strong {
+    color: #333;
+}
+
+.ponto-info.total {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed #ccc;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.ponto-info.total strong {
+    color: #1a73e8;
+    font-size: 1.3rem;
+}
+
+.text-green {
+    color: #28a745 !important;
+}
+
+/* Opções de Troca */
+.troca-options {
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.troca-options label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #333;
+}
+
+.item-troca {
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    margin-bottom: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.item-troca:hover {
+    background-color: #f0f7ff;
+}
+
+.item-troca input[type="radio"] {
+    margin-right: 12px;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.item-troca label {
+    margin-bottom: 0;
+    cursor: pointer;
+    flex-grow: 1;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.item-troca span {
+    color: #1a73e8;
+    font-weight: bold;
+    float: right;
+}
+
+/* Botões */
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.btn-entrar, .btn-cadastrar {
+    padding: 12px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.btn-entrar {
+    background-color: #1a73e8;
+    color: white;
+}
+
+.btn-entrar:hover {
+    background-color: #1557b0;
+    transform: translateY(-2px);
+}
+
+.btn-cadastrar {
+    background-color: transparent;
+    color: #1a73e8;
+    border: 2px solid #1a73e8;
+}
+
+.btn-cadastrar:hover {
+    background-color: #e8f0fe;
+}
